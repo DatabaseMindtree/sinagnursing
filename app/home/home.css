@@ -853,3 +853,88 @@
   color: #fff;
 }
 
+/* ===== Tighter rhythm on phones: smaller gaps, smaller padding ===== */
+@media (max-width: 600px) {
+  .hero-split {
+    margin: 0 1rem 1.1rem;
+  }
+
+  .hero-col-visual {
+    padding: 1.5rem 1.25rem 0;
+  }
+
+  .hero-col-text {
+    padding: 1.25rem 1.25rem 1.75rem;
+  }
+
+  .hero-visual {
+    max-width: 190px;
+  }
+
+  .hero-split-title {
+    font-size: 1.7rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-tag-row {
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-tag {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.78rem;
+  }
+
+  .courses,
+  .app-promo,
+  .services-section {
+    margin: 0 1rem 1.1rem;
+  }
+
+  .courses {
+    padding: 2rem 1.25rem;
+  }
+
+  .courses-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .courses-heading,
+  .services-heading {
+    font-size: 1.6rem;
+  }
+
+  .courses-grid {
+    gap: 1.1rem;
+  }
+
+  .app-promo {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .app-promo-heading {
+    font-size: 1.85rem;
+  }
+
+  .app-promo-desc {
+    margin-bottom: 1.4rem;
+  }
+
+  .app-promo-list {
+    margin-bottom: 1.5rem;
+  }
+
+  .services-section {
+    padding: 2rem 1.25rem;
+  }
+
+  .services-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .services-grid {
+    gap: 1.1rem;
+  }
+}
+

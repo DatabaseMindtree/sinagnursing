@@ -150,7 +150,6 @@
 @media (max-width: 860px) {
   .nav {
     padding: 1rem 1.25rem;
-    position: relative;
   }
 
   .logo-img {
@@ -288,5 +287,12 @@
     margin-top: 0.6rem;
     text-align: center;
     width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    margin: 0.75rem 1rem;
+    padding: 0.8rem 0.9rem;
   }
 }
