@@ -1,0 +1,220 @@
+/* OSCE-specific pieces not covered by the shared ../courses.css system */
+
+.osce-rhythm {
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 30px rgba(11, 58, 86, 0.07);
+}
+
+.osce-rhythm-caption {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #1b6b93;
+  margin-bottom: 1rem;
+}
+
+.osce-rhythm-row {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.osce-rhythm-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.osce-rhythm-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0b3a56;
+}
+
+.osce-rhythm-label {
+  font-size: 0.78rem;
+  color: #5a6472;
+}
+
+.osce-rhythm-note {
+  font-size: 0.82rem;
+  color: #5a6472;
+  font-style: italic;
+}
+
+.osce-skills {
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+
+.osce-skills-title {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0d1b2a;
+  margin: 0 0 1.25rem;
+}
+
+.osce-skill-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid #e3e8ed;
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #334152;
+}
+
+.osce-skill-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1b6b93, #0b3a56);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.osce-exam-footnote {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.88rem;
+  color: #5a6472;
+  line-height: 1.6;
+}
+
+.osce-exam-footnote a {
+  color: #1b6b93;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.osce-addon-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.osce-addon-list li {
+  background: #fff;
+  border: 1px solid #e3e8ed;
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  font-size: 0.9rem;
+  color: #334152;
+  box-shadow: 0 6px 18px rgba(11, 58, 86, 0.05);
+}
+
+.osce-academy-list {
+  max-width: 700px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+
+.osce-academy-list li {
+  background: #fff;
+  border: 1px solid #e3e8ed;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  font-size: 0.88rem;
+  color: #334152;
+  box-shadow: 0 6px 18px rgba(11, 58, 86, 0.05);
+}
+
+.osce-campus-address {
+  font-size: 0.85rem;
+  color: #334152;
+  margin: 0 0 0.3rem;
+}
+
+.osce-campus-phone {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1b6b93;
+  margin: 0 0 1rem;
+}
+
+.osce-campus-features {
+  list-style: none;
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid #e3e8ed;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.5rem 1.5rem;
+}
+
+.osce-campus-features li {
+  font-size: 0.82rem;
+  color: #334152;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.osce-campus-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #1b6b93;
+  font-weight: 800;
+}
+
+.osce-journey {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.osce-journey-step {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid #e3e8ed;
+  border-radius: 999px;
+  padding: 0.7rem 1.25rem 0.7rem 0.7rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0d1b2a;
+  box-shadow: 0 6px 18px rgba(11, 58, 86, 0.05);
+}
+
+.osce-journey-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1b6b93, #0b3a56);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

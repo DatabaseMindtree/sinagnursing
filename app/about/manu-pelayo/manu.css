@@ -1,0 +1,131 @@
+.founder-page {
+  padding-bottom: 2rem;
+}
+
+.founder-hero {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  align-items: stretch;
+  margin: 0 1.5rem 2rem;
+  border-radius: 20px;
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.founder-hero-photo {
+  position: relative;
+  background: #0b3a56;
+}
+
+.founder-hero-photo img {
+  object-fit: cover;
+}
+
+.founder-hero-info {
+  background: linear-gradient(135deg, #1b6b93 0%, #0b3a56 100%);
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.founder-back-link {
+  display: inline-block;
+  color: #9fd4ea;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+}
+
+.founder-back-link:hover {
+  text-decoration: underline;
+}
+
+.founder-hero-name {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 0.4rem;
+}
+
+.founder-hero-title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9fd4ea;
+  margin: 0 0 1.25rem;
+}
+
+.founder-hero-tagline {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #d7e7f0;
+  margin: 0;
+  max-width: 480px;
+}
+
+.founder-credentials {
+  padding: 0 1.5rem 2rem;
+}
+
+.founder-credentials-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.founder-credential-card {
+  background: #fff;
+  border: 1px solid #e3e8ed;
+  border-left: 4px solid #1b6b93;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 8px 22px rgba(13, 27, 42, 0.06);
+}
+
+.founder-credential-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0d1b2a;
+  margin: 0 0 0.3rem;
+}
+
+.founder-credential-card p {
+  font-size: 0.88rem;
+  color: #5a6472;
+  margin: 0;
+}
+
+.founder-bio {
+  padding: 1rem 1.5rem 3rem;
+}
+
+.founder-bio-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.founder-bio-inner p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #334152;
+  margin: 0 0 1.25rem;
+}
+
+.founder-bio-inner p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+  .founder-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-hero-photo {
+    min-height: 320px;
+  }
+}

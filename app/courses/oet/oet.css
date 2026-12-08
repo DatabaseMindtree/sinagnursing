@@ -1,0 +1,92 @@
+/* OET-specific: the L/R/W/S exam stepper */
+
+.oet-stepper {
+  max-width: 980px;
+  margin: 0 auto 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+.oet-stepper::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 2px;
+  background: linear-gradient(90deg, #1b6b93, #ffb648);
+  opacity: 0.4;
+}
+
+.oet-step {
+  position: relative;
+  text-align: center;
+  padding: 0 0.75rem;
+}
+
+.oet-step-node {
+  position: relative;
+  z-index: 1;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1b6b93 0%, #0b3a56 100%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 22px rgba(11, 58, 86, 0.25);
+}
+
+.oet-step-title {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0d1b2a;
+  margin: 0 0 0.5rem;
+}
+
+.oet-step-title span {
+  font-weight: 600;
+  color: #1b6b93;
+}
+
+.oet-step-desc {
+  font-size: 0.85rem;
+  color: #5a6472;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .oet-stepper {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .oet-stepper::before {
+    top: 0;
+    bottom: 0;
+    left: 24px;
+    width: 2px;
+    height: auto;
+    right: auto;
+  }
+
+  .oet-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    text-align: left;
+    padding-left: 0;
+  }
+
+  .oet-step-node {
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
