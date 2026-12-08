@@ -13,16 +13,16 @@ const highlightedCountries = [
 ];
 
 const mapPins = [
-  { coordinates: [78, 22], caption: "India", countryCode: "IN" },
+  { coordinates: [122, 13], caption: "Philippines", countryCode: "PH" },
   { coordinates: [134, -25], caption: "Australia", countryCode: "AU" },
   { coordinates: [172, -41], caption: "New Zealand", countryCode: "NZ" },
 ];
 
 const quickContacts = [
   {
-    label: "India Office",
-    value: "+91 97700 00000",
-    href: "tel:+919770000000",
+    label: "Philippines Office",
+    value: "+63 900 000 0000",
+    href: "tel:+639000000000",
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
@@ -64,14 +64,14 @@ const quickContacts = [
 
 const offices = [
   {
-    country: "India",
-    badge: "IN",
-    city: "Kerala",
-    address: "Olivet, M.C. Road, Panavely, Kottarakkara, Kollam, Kerala 691532",
-    phone: "+91 97700 00000",
-    tel: "tel:+919770000000",
+    country: "Philippines",
+    badge: "PH",
+    city: "",
+    address: "",
+    phone: "+63 900 000 0000",
+    tel: "tel:+639000000000",
     email: "info@sinagnursing.com",
-    mapQuery: "Olivet+MC+Road+Panavely+Kottarakkara+Kollam+Kerala",
+    mapQuery: "",
   },
   {
     country: "New Zealand",
@@ -82,16 +82,6 @@ const offices = [
     tel: "tel:+64220000000",
     email: "info@sinagnursing.com",
     mapQuery: "63+Wrights+Road+Middleton+Christchurch",
-  },
-  {
-    country: "New Zealand",
-    badge: "NZ",
-    city: "Auckland",
-    address: "30/167 Whitney Street, Blockhouse Bay, Auckland, 0600",
-    phone: "+64 21 000 0000",
-    tel: "tel:+64210000000",
-    email: "info@sinagnursing.com",
-    mapQuery: "30/167+Whitney+Street+Blockhouse+Bay+Auckland",
   },
 ];
 
@@ -184,7 +174,7 @@ export default function Page() {
           </h1>
           <p className="contact-hero-subtitle">
             We&apos;re here to guide you every step of the way. Reach out to
-            our offices across New Zealand and India.
+            our offices across New Zealand and the Philippines.
           </p>
         </div>
 
@@ -217,7 +207,7 @@ export default function Page() {
             <div
               className="office-card reveal"
               style={{ transitionDelay: `${i * 0.1}s` }}
-              key={o.city}
+              key={o.country}
             >
               <div className="office-card-top">
                 <span className="office-icon">
@@ -227,12 +217,12 @@ export default function Page() {
                   </svg>
                 </span>
                 <div>
-                  <h3 className="office-city">{o.city}</h3>
-                  <p className="office-country">{o.country}</p>
+                  <h3 className="office-city">{o.city || o.country}</h3>
+                  {o.city && <p className="office-country">{o.country}</p>}
                 </div>
                 <span className="office-badge">{o.badge}</span>
               </div>
-              <p className="office-address">{o.address}</p>
+              {o.address && <p className="office-address">{o.address}</p>}
               <a href={o.tel} className="office-phone">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
@@ -242,18 +232,20 @@ export default function Page() {
               <a href={`mailto:${o.email}`} className="office-email">
                 {o.email}
               </a>
-              <a
-                href={`https://maps.google.com/?q=${o.mapQuery}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="office-map-btn"
-              >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-                View on Map
-              </a>
+              {o.mapQuery && (
+                <a
+                  href={`https://maps.google.com/?q=${o.mapQuery}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="office-map-btn"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  View on Map
+                </a>
+              )}
             </div>
           ))}
         </div>

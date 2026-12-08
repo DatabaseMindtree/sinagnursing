@@ -73,15 +73,7 @@ export default function Footer() {
             </li>
             <li>
               <span className="footer-icon">📍</span>
-              <span>Kottarakkara, Kollam, Kerala 691532</span>
-            </li>
-            <li>
-              <span className="footer-icon">📍</span>
               <span>Middleton, Christchurch</span>
-            </li>
-            <li>
-              <span className="footer-icon">📍</span>
-              <span>Blockhouse Bay, Auckland 0600</span>
             </li>
           </ul>
         </div>
